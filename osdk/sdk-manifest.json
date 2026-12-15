@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isic-631-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsic6311Identi",
+  "ontologySha256": "05e679ca69b37bd5029879023576bf28325be91235386638770872c7368a10b8",
+  "ontologyMetadataSha256": "f3a9d97571698c01f71dfd2849f34ae6cb880a261598c62ecd27fa7aacffcb88",
+  "sdkTreeSha256": "f045d766ccf575e4a7e3490c3447fea76a85d001785f3f99bfea28093ecfe11e",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "7003b850c3b7729655bd2970cc6da40b9c089bb8f0cab952ed36953667c962ce"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "54f9a9297ca3713f22c6af649daa2aeaad51fc012d057622a1445068b2074928"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "066f2deed9ccb2e0c6ab235b8a8c12624aef316abfcb7c891d7a10f41523728c"
+    },
+    {
+      "path": "sdk/ontology/actions/evaluatePlanSellability.ts",
+      "sha256": "d18980182b23df0a650bcf6ca3ac06734e6b484b03b38dc5174b8e01c2515198"
+    },
+    {
+      "path": "sdk/ontology/actions/generateInvoiceFromMetering.ts",
+      "sha256": "9909fa55004909b4d82ff032803f7e9e39392cbe2bbe9be017a27360af6a39ba"
+    },
+    {
+      "path": "sdk/ontology/actions/recordMeteringMeasurement.ts",
+      "sha256": "3437869a221acbc320de8cf09db6d2ca272dd5cd8a3fde147be806fc01ad484f"
+    },
+    {
+      "path": "sdk/ontology/actions/registerDidAuthority.ts",
+      "sha256": "486b82f99c1303005da04133cbc7b9901ca0dace3322b3fe0d6175eea046e131"
+    },
+    {
+      "path": "sdk/ontology/actions/reviewPricingGate.ts",
+      "sha256": "3967f25c855a18dec72c216668784b8f8e693f8277c58f06bf67c3a7569fce6e"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "33d36eafc9b22d8c22434c4028af0e4c684045356bd0da7ac92ca126415f662c"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "8dfe782fce9526a67b9b8a9a1d76fb429c1e44b66349cd517d7056f8e935dd66"
+    },
+    {
+      "path": "sdk/ontology/objects/AuthenticationService.ts",
+      "sha256": "fbca86a89ecc3e40ee0d51055d0aeb78837f2934903d526daac7e36ecc037278"
+    },
+    {
+      "path": "sdk/ontology/objects/DidAuthority.ts",
+      "sha256": "84e25e878675d2e0f6d8391014410eef2952c41d4de9366295d51b1624291768"
+    },
+    {
+      "path": "sdk/ontology/objects/IdentityServicePlan.ts",
+      "sha256": "a27548902144f234df111a24cb090a3adf3d73d26a8c3e15a157c30c1497d994"
+    },
+    {
+      "path": "sdk/ontology/objects/InvoiceDocument.ts",
+      "sha256": "fb355e02951cf137005961b939290db1a0459e01a5bf30238a0c11c591c5ea1b"
+    },
+    {
+      "path": "sdk/ontology/objects/MeteringRecord.ts",
+      "sha256": "dfa221e6c89b2008e6d2aebc4aaec2f5976082586558757d3f1e8eae25c4a7cd"
+    },
+    {
+      "path": "sdk/ontology/objects/PricingGate.ts",
+      "sha256": "eacdcf6101922aad6e2958d57cd8d40f3154991010f446a18a10cb841512651b"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
