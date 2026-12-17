@@ -1,9 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { MeteringRecord } from './MeteringRecord.js';
-import type { PricingGate } from './PricingGate.js';
-import type { InvoiceDocument } from './InvoiceDocument.js';
+import type { Isic6311ConceptNode } from './Isic6311ConceptNode.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -17,28 +15,40 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace IdentityServicePlan {
+export namespace Isic6311CrosswalkEdge {
   export type PropertyKeys =
+    | 'canonicalTargetId'
+    | 'conceptNodeId'
     | 'createdAt'
+    | 'crosswalkEdgeId'
     | 'egressPermitted'
-    | 'entityId'
     | 'executionMode'
     | 'governanceStatus'
-    | 'isicCode'
-    | 'planName'
-    | 'sellable'
-    | 'status'
-    | 'unitPrice'
+    | 'mappingRelation'
+    | 'ontologyVerificationState'
+    | 'repositoryAnchorId'
+    | 'targetConceptCode'
+    | 'targetSchemeCode'
     | 'updatedAt'
     | 'validationDigest';
 
   export interface Links {
-    readonly invoice: $SingleLinkAccessor<InvoiceDocument>;
-    readonly meteringRecords: MeteringRecord.ObjectSet;
-    readonly pricingGates: PricingGate.ObjectSet;
+    readonly sourceConcept: $SingleLinkAccessor<Isic6311ConceptNode>;
   }
 
   export interface Props {
+    /**
+     *   property status: active
+     *
+     *   display name: 'CanonicalTargetId'
+     */
+    readonly canonicalTargetId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'ConceptNodeId'
+     */
+    readonly conceptNodeId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -48,15 +58,15 @@ export namespace IdentityServicePlan {
     /**
      *   property status: active
      *
-     *   display name: 'EgressPermitted'
+     *   display name: 'CrosswalkEdgeId'
      */
-    readonly egressPermitted: $PropType['boolean'] | undefined;
+    readonly crosswalkEdgeId: $PropType['string'];
     /**
      *   property status: active
      *
-     *   display name: 'EntityId'
+     *   display name: 'EgressPermitted'
      */
-    readonly entityId: $PropType['string'];
+    readonly egressPermitted: $PropType['boolean'] | undefined;
     /**
      *   property status: active
      *
@@ -72,33 +82,33 @@ export namespace IdentityServicePlan {
     /**
      *   property status: active
      *
-     *   display name: 'IsicCode'
+     *   display name: 'MappingRelation'
      */
-    readonly isicCode: $PropType['string'] | undefined;
+    readonly mappingRelation: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'PlanName'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly planName: $PropType['string'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'Sellable'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly sellable: $PropType['boolean'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'Status'
+     *   display name: 'TargetConceptCode'
      */
-    readonly status: $PropType['string'] | undefined;
+    readonly targetConceptCode: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'UnitPrice'
+     *   display name: 'TargetSchemeCode'
      */
-    readonly unitPrice: $PropType['double'] | undefined;
+    readonly targetSchemeCode: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -114,35 +124,35 @@ export namespace IdentityServicePlan {
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<IdentityServicePlan, IdentityServicePlan.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isic6311CrosswalkEdge, Isic6311CrosswalkEdge.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof IdentityServicePlan.Props = keyof IdentityServicePlan.Props,
-  > = $Osdk.Instance<IdentityServicePlan, OPTIONS, K>;
+    K extends keyof Isic6311CrosswalkEdge.Props = keyof Isic6311CrosswalkEdge.Props,
+  > = $Osdk.Instance<Isic6311CrosswalkEdge, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof IdentityServicePlan.Props = keyof IdentityServicePlan.Props,
+    K extends keyof Isic6311CrosswalkEdge.Props = keyof Isic6311CrosswalkEdge.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface IdentityServicePlan extends $ObjectTypeDefinition {
+export interface Isic6311CrosswalkEdge extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'IdentityServicePlan';
-  primaryKeyApiName: 'entityId';
+  apiName: 'Isic6311CrosswalkEdge';
+  primaryKeyApiName: 'crosswalkEdgeId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: IdentityServicePlan.ObjectSet;
-    props: IdentityServicePlan.Props;
-    linksType: IdentityServicePlan.Links;
-    strictProps: IdentityServicePlan.StrictProps;
-    requiredProps: 'entityId';
-    apiName: 'IdentityServicePlan';
-    description: 'A sellable hosting plan for the identity service, defined in pricing.edn with status, gates, and pricing parameters.';
-    displayName: 'Identity Service Plan';
+    objectSet: Isic6311CrosswalkEdge.ObjectSet;
+    props: Isic6311CrosswalkEdge.Props;
+    linksType: Isic6311CrosswalkEdge.Links;
+    strictProps: Isic6311CrosswalkEdge.StrictProps;
+    requiredProps: 'crosswalkEdgeId';
+    apiName: 'Isic6311CrosswalkEdge';
+    description: 'Deterministic typed crosswalk link connecting ISIC-6311 concepts to external registries.';
+    displayName: 'ISIC-6311 Crosswalk Edge';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -150,20 +160,30 @@ export interface IdentityServicePlan extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      invoice: $ObjectMetadata.Link<InvoiceDocument, false>;
-      meteringRecords: $ObjectMetadata.Link<MeteringRecord, true>;
-      pricingGates: $ObjectMetadata.Link<PricingGate, true>;
+      sourceConcept: $ObjectMetadata.Link<Isic6311ConceptNode, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'entityId';
+    primaryKeyApiName: 'crosswalkEdgeId';
     primaryKeyType: 'string';
     properties: {
+      /**
+       *   property status: active
+       *
+       *   display name: 'CanonicalTargetId'
+       */
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'ConceptNodeId'
+       */
+      conceptNodeId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -173,15 +193,15 @@ export interface IdentityServicePlan extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'EgressPermitted'
+       *   display name: 'CrosswalkEdgeId'
        */
-      egressPermitted: $PropertyDef<'boolean', 'nullable', 'single'>;
+      crosswalkEdgeId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'EntityId'
+       *   display name: 'EgressPermitted'
        */
-      entityId: $PropertyDef<'string', 'non-nullable', 'single'>;
+      egressPermitted: $PropertyDef<'boolean', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -197,33 +217,33 @@ export interface IdentityServicePlan extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'IsicCode'
+       *   display name: 'MappingRelation'
        */
-      isicCode: $PropertyDef<'string', 'nullable', 'single'>;
+      mappingRelation: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'PlanName'
+       *   display name: 'OntologyVerificationState'
        */
-      planName: $PropertyDef<'string', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'Sellable'
+       *   display name: 'RepositoryAnchorId'
        */
-      sellable: $PropertyDef<'boolean', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'Status'
+       *   display name: 'TargetConceptCode'
        */
-      status: $PropertyDef<'string', 'nullable', 'single'>;
+      targetConceptCode: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'UnitPrice'
+       *   display name: 'TargetSchemeCode'
        */
-      unitPrice: $PropertyDef<'double', 'nullable', 'single'>;
+      targetSchemeCode: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -237,21 +257,21 @@ export interface IdentityServicePlan extends $ObjectTypeDefinition {
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
     };
-    rid: 'ri.IdentityServicePlan';
+    rid: 'ri.Isic6311CrosswalkEdge';
     status: 'ACTIVE';
-    titleProperty: 'entityId';
+    titleProperty: 'crosswalkEdgeId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const IdentityServicePlan = {
+export const Isic6311CrosswalkEdge = {
   type: 'object',
-  apiName: 'IdentityServicePlan',
+  apiName: 'Isic6311CrosswalkEdge',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'entityId',
+  primaryKeyApiName: 'crosswalkEdgeId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.IdentityServicePlan',
+    rid: 'ri.Isic6311CrosswalkEdge',
   },
-} satisfies IdentityServicePlan & { internalDoNotUseMetadata: { rid: string } } as IdentityServicePlan;
+} satisfies Isic6311CrosswalkEdge & { internalDoNotUseMetadata: { rid: string } } as Isic6311CrosswalkEdge;
