@@ -1,22 +1,16 @@
-export {
-  evaluatePlanSellability,
-  generateInvoiceFromMetering,
-  recordMeteringMeasurement,
-  registerDidAuthority,
-  reviewPricingGate,
-} from './ontology/actions.js';
+export { confirmTaxonomyScheme, recordCrosswalkEdge, registerConceptNode } from './ontology/actions.js';
 export * as $Actions from './ontology/actions.js';
 export {} from './ontology/agents.js';
 export * as $Agents from './ontology/agents.js';
 export { DomainGovernedArtifact } from './ontology/interfaces.js';
 export * as $Interfaces from './ontology/interfaces.js';
 export {
-  AuthenticationService,
-  DidAuthority,
-  IdentityServicePlan,
-  InvoiceDocument,
-  MeteringRecord,
-  PricingGate,
+  RepositoryAnchor,
+  Isic6311ConceptNode,
+  Isic6311CrosswalkEdge,
+  Isic6311Receipt,
+  Isic6311SchemeEntry,
+  BunruiTaikeiScheme,
 } from './ontology/objects.js';
 export * as $Objects from './ontology/objects.js';
 export {} from './ontology/queries.js';
